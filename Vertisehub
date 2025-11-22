@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adult Tube Template</title>
+    <style>
+        body { background: #111; color: #fff; font-family: Arial; margin: 0; }
+        header { background: #000; padding: 20px; text-align: center; font-size: 28px; font-weight: bold; }
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; padding: 20px; }
+        .thumb { background: #222; padding: 10px; border-radius: 8px; }
+        .thumb img { width: 100%; border-radius: 8px; }
+        .title { margin-top: 8px; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <header>Meu Tube Adulto</header>
+
+    <div class="video-grid">
+        <div class="thumb">
+            <img src="https://via.placeholder.com/300x200" alt="thumb">
+            <div class="title">Vídeo Exemplo 1</div>
+        </div>
+
+        <div class="thumb">
+            <img src="https://via.placeholder.com/300x200" alt="thumb">
+            <div class="title">Vídeo Exemplo 2</div>
+        </div>
+
+        <div class="thumb">
+            <img src="https://via.placeholder.com/300x200" alt="thumb">
+            <div class="title">Vídeo Exemplo 3</div>
+        </div>
+    </div>
+</body>
+</html>
